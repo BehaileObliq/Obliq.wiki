@@ -1,0 +1,2 @@
+Welcome to the Obliq wiki!
+..Hey I Am Behaile Im Studying Computer Science In Ma home Country ANd I Have Tagged Account I Will Post Later And I M Going To Teach Some Beginner Java Peogramming Language And posting Some Projects In My Tagged Acccount And Also in This Account ..U Will Get Me In The next Move
